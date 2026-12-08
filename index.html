@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Eshetu Henok — 4th Year Software Engineering Student at Mizan-Tepi University, Full-Stack Developer & UI Architect based in Addis Ababa, Ethiopia." />
+  <meta name="theme-color" content="#090b10" />
+  <title>Eshetu Henok — Software Engineering Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="page-progress" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Header / Navbar -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo" data-cursor>Portifolio<span>.</span></a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#about" data-nav-link data-cursor>About</a></li>
+          <li><a href="#skills" data-nav-link data-cursor>Skills</a></li>
+          <li><a href="#experience" data-nav-link data-cursor>Experience</a></li>
+          <li><a href="#projects" data-nav-link data-cursor>Projects</a></li>
+          <li><a href="#writing" data-nav-link data-cursor>Writing</a></li>
+          <li><a href="#contact" data-nav-link data-cursor>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn cmd-trigger" type="button" aria-label="Open command palette (Ctrl+K)"
+          title="Command Palette (Ctrl+K)" data-cursor>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+          <span class="kbd-hint">Ctrl K</span>
+        </button>
+
+        <button class="btn-outline-sm" type="button" data-open-resume data-cursor>
+          Resume
+        </button>
+
+        <button class="theme-toggle magnetic" type="button" aria-label="Toggle color theme" aria-pressed="false"
+          data-cursor>
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span class="theme-label">Theme</span>
+        </button>
+
+        <button class="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false"
+          aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <nav class="mobile-drawer-panel" aria-label="Mobile navigation">
+      <div class="mobile-drawer-header">
+        <span class="logo">Portifolio<span>.</span></span>
+        <button class="icon-btn" type="button" aria-label="Close navigation menu" data-close-drawer>✕</button>
+      </div>
+      <ul class="mobile-nav-links">
+        <li><a href="#about" data-close-drawer>About</a></li>
+        <li><a href="#skills" data-close-drawer>Skills</a></li>
+        <li><a href="#experience" data-close-drawer>Experience</a></li>
+        <li><a href="#projects" data-close-drawer>Projects</a></li>
+        <li><a href="#testimonials" data-close-drawer>Testimonials</a></li>
+        <li><a href="#writing" data-close-drawer>Writing</a></li>
+        <li><a href="#contact" data-close-drawer>Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-actions">
+        <button class="btn btn-primary" type="button" data-open-resume data-close-drawer>View Resume / CV</button>
+        <button class="btn btn-ghost" type="button" data-copy-email data-close-drawer>Copy Email Address</button>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            4th Year Software Engineering Student · Open to Internships &amp; Projects
+          </div>
+
+          <h1 class="reveal">
+            Engineering digital products with <span class="gradient-text">precision &amp; craft</span>.
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            I'm <strong>Eshetu Henok</strong>, a 4th-year Software Engineering student at <strong>Mizan-Tepi University</strong> based in <strong>Addis Ababa, Ethiopia</strong>, specializing in
+            <span class="typed-role" aria-live="polite">scalable design systems</span>.
+            I build fast, accessible, and resilient web applications from concept to production.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary magnetic" data-cursor>
+              View Selected Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <button type="button" class="btn btn-ghost magnetic" data-open-resume data-cursor>
+              Resume / CV
+            </button>
+            <button type="button" class="btn btn-ghost magnetic" data-copy-email data-cursor>
+              Copy Email
+            </button>
+          </div>
+
+          <div class="hero-socials reveal">
+            <a href="https://github.com" target="_blank" rel="noreferrer" aria-label="GitHub" data-cursor>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn" data-cursor>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="X / Twitter" data-cursor>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117Z" />
+              </svg>
+              <span>X / Twitter</span>
+            </a>
+          </div>
+
+          <div class="hero-stats reveal">
+            <div class="stat">
+              <strong data-count="4" data-suffix="th">4th</strong>
+              <span>Year B.Sc. SE Student</span>
+            </div>
+            <div class="stat">
+              <strong data-count="20" data-suffix="+">20+</strong>
+              <span>Projects Built</span>
+            </div>
+            <div class="stat">
+              <strong data-count="99" data-suffix="%">99%</strong>
+              <span>Lighthouse Avg</span>
+            </div>
+            <div class="stat">
+              <strong data-count="3" data-suffix="+">3+</strong>
+              <span>Years Coding</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Profile & Code Card -->
+        <div class="hero-visual reveal" data-cursor>
+          <div class="glass-card profile-card">
+            <div class="profile-avatar-wrap">
+              <div class="profile-avatar">
+                <img id="profile-photo" src="profile.jpg" alt="Eshetu Henok" hidden />
+                <span id="profile-monogram" aria-hidden="true">EH</span>
+              </div>
+              <span class="profile-online" title="Available for opportunities" aria-hidden="true"></span>
+            </div>
+
+            <div class="profile-meta">
+              <div class="profile-name-row">
+                <h2>Eshetu Henok</h2>
+                <span class="profile-pill">4th Year SE</span>
+              </div>
+              <p class="profile-role">Software Engineering Student &amp; Full-Stack Developer</p>
+              <p class="profile-loc">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+                Mizan-Tepi University · Addis Ababa, Ethiopia
+              </p>
+            </div>
+
+            <div class="profile-photo-actions">
+              <input type="file" id="profile-photo-input" accept="image/*" hidden />
+              <button type="button" class="copy-chip" id="upload-photo-btn" hidden>Upload Photo</button>
+            </div>
+          </div>
+
+          <div class="glass-card code-preview">
+            <div class="code-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="code-tabs" role="tablist" aria-label="Developer profile tabs">
+                <button class="code-tab active" type="button" role="tab" aria-selected="true"
+                  data-tab="profile">profile.ts</button>
+                <button class="code-tab" type="button" role="tab" aria-selected="false"
+                  data-tab="stack">stack.json</button>
+                <button class="code-tab" type="button" role="tab" aria-selected="false"
+                  data-tab="status">status.sh</button>
+              </div>
+            </div>
+
+            <div class="code-panel active" data-panel="profile">
+              <pre><code><span class="kw">export const</span> <span class="var">engineer</span> = {
+  <span class="prop">name</span>: <span class="str">"Eshetu Henok"</span>,
+  <span class="prop">role</span>: <span class="str">"4th Year Software Engineering Student"</span>,
+  <span class="prop">university</span>: <span class="str">"Mizan-Tepi University"</span>,
+  <span class="prop">location</span>: <span class="str">"Addis Ababa, Ethiopia"</span>,
+  <span class="prop">focus</span>: [
+    <span class="str">"Full-Stack Web Apps"</span>,
+    <span class="str">"AI &amp; Machine Learning"</span>,
+    <span class="str">"Design Systems"</span>
+  ],
+  <span class="prop">openToOpportunities</span>: <span class="bool">true</span>
+};</code></pre>
+            </div>
+
+            <div class="code-panel" data-panel="stack" hidden>
+              <pre><code>{
+  <span class="prop">"frontend"</span>: [<span class="str">"TypeScript"</span>, <span class="str">"React"</span>, <span class="str">"Next.js"</span>, <span class="str">"CSS"</span>],
+  <span class="prop">"backend"</span>: [<span class="str">"Node.js"</span>, <span class="str">"Python"</span>, <span class="str">"PostgreSQL"</span>, <span class="str">"Redis"</span>],
+  <span class="prop">"ai_ml"</span>: [<span class="str">"PyTorch"</span>, <span class="str">"Scikit-learn"</span>, <span class="str">"Pandas"</span>, <span class="str">"LLMs / RAG"</span>],
+  <span class="prop">"cloud"</span>: [<span class="str">"Docker"</span>, <span class="str">"AWS"</span>, <span class="str">"Cloudflare"</span>, <span class="str">"GitHub Actions"</span>],
+  <span class="prop">"testing"</span>: [<span class="str">"Vitest"</span>, <span class="str">"Playwright"</span>, <span class="str">"Storybook"</span>]
+}</code></pre>
+            </div>
+
+            <div class="code-panel" data-panel="status" hidden>
+              <pre><code><span class="kw">$</span> npx eshetu-henok --status
+<span class="str">✔</span> Education: B.Sc. Software Engineering (4th Year, MTU)
+<span class="str">✔</span> Base: Addis Ababa, Ethiopia (UTC+3)
+<span class="str">✔</span> Availability: Internships, Freelance &amp; Collaboration
+<span class="kw">$</span> <span class="var">echo</span> <span class="str">"eshetuhenok@portifolio.dev"</span></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Services Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">About &amp; Services</span>
+          <h2>Bridging design systems and scalable engineering</h2>
+          <p class="section-lead">I partner with startups and product teams to ship interfaces that feel effortless and
+            backends that scale without drama.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text glass-card reveal">
+            <div class="about-bio">
+              <h3>Crafting software people genuinely enjoy using</h3>
+              <p>
+                I'm Eshetu Henok, a 4th-year Software Engineering student at Mizan-Tepi University, living in Addis Ababa, Ethiopia. I focus on full-stack web development, modern UI architecture, and building reliable digital products that solve real-world problems.
+              </p>
+              <p>
+                Alongside my academic studies in algorithms, databases, and distributed systems, I build production-style web apps, contribute to open-source tooling, and continuously refine my craft in performance and accessibility.
+              </p>
+            </div>
+            <div class="principles-list">
+              <div class="principle">
+                <span class="principle-num">01</span>
+                <div>
+                  <strong>Performance First</strong>
+                  <p>Sub-second FCP, lean bundles, and zero layout shift by default.</p>
+                </div>
+              </div>
+              <div class="principle">
+                <span class="principle-num">02</span>
+                <div>
+                  <strong>Accessible by Design</strong>
+                  <p>Semantic HTML, keyboard navigation, and WCAG AA+ contrast.</p>
+                </div>
+              </div>
+              <div class="principle">
+                <span class="principle-num">03</span>
+                <div>
+                  <strong>Maintainable Systems</strong>
+                  <p>Typed contracts, automated tests, and clean documentation.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card glass-card reveal" data-cursor>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="14" rx="2" />
+                  <path d="M8 20h8M12 18v2" />
+                </svg>
+              </div>
+              <h3>Frontend Architecture</h3>
+              <p>Responsive, accessible, and fluid interfaces built with TypeScript, React, Next.js, and modern CSS.</p>
+            </article>
+
+            <article class="service-card glass-card reveal" data-cursor>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <ellipse cx="12" cy="5" rx="8" ry="3" />
+                  <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+                  <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" />
+                </svg>
+              </div>
+              <h3>Backend &amp; APIs</h3>
+              <p>Resilient REST &amp; GraphQL services, PostgreSQL schema design, caching, and automated CI/CD.</p>
+            </article>
+
+            <article class="service-card glass-card reveal" data-cursor>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" />
+                  <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" />
+                </svg>
+              </div>
+              <h3>Design Systems</h3>
+              <p>Tokenized component libraries, Figma-to-code workflows, and interactive Storybook documentation.</p>
+            </article>
+
+            <article class="service-card glass-card reveal" data-cursor>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" />
+                </svg>
+              </div>
+              <h3>Performance Audits</h3>
+              <p>Core Web Vitals optimization, bundle trimming, render profiling, and accessibility remediation.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Capabilities</span>
+          <h2>Tools &amp; Technologies</h2>
+          <p class="section-lead">A battle-tested toolkit across the full web stack, from pixel-level CSS to distributed
+            data layers.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group glass-card reveal">
+            <div class="skill-group-head">
+              <h3>Frontend &amp; UI</h3>
+              <span class="skill-badge">Core</span>
+            </div>
+            <ul class="skill-tags">
+              <li>HTML5 &amp; Semantic Markup</li>
+              <li>Modern CSS / Grid / Container Queries</li>
+              <li>JavaScript (ES2024+)</li>
+              <li>TypeScript</li>
+              <li>React 19 / Next.js</li>
+              <li>Tailwind CSS</li>
+              <li>Motion / Web Animations</li>
+            </ul>
+          </div>
+
+          <div class="skill-group glass-card reveal">
+            <div class="skill-group-head">
+              <h3>Backend &amp; Data</h3>
+              <span class="skill-badge">Core</span>
+            </div>
+            <ul class="skill-tags">
+              <li>Node.js &amp; Express / Fastify</li>
+              <li>Python / FastAPI</li>
+              <li>PostgreSQL &amp; Prisma</li>
+              <li>Redis &amp; Queues</li>
+              <li>REST &amp; GraphQL</li>
+              <li>WebSockets / SSE</li>
+              <li>OAuth2 / JWT Security</li>
+            </ul>
+          </div>
+
+          <div class="skill-group glass-card reveal">
+            <div class="skill-group-head">
+              <h3>AI &amp; Machine Learning</h3>
+              <span class="skill-badge">AI / ML</span>
+            </div>
+            <ul class="skill-tags">
+              <li>Python &amp; Jupyter</li>
+              <li>PyTorch &amp; Neural Networks</li>
+              <li>Scikit-learn &amp; Classical ML</li>
+              <li>Pandas &amp; NumPy</li>
+              <li>NLP &amp; LLMs / RAG</li>
+              <li>Computer Vision (CNN)</li>
+              <li>Model Evaluation &amp; Tuning</li>
+            </ul>
+          </div>
+
+          <div class="skill-group glass-card reveal">
+            <div class="skill-group-head">
+              <h3>Cloud, Testing &amp; Design</h3>
+              <span class="skill-badge">Workflow</span>
+            </div>
+            <ul class="skill-tags">
+              <li>Git &amp; GitHub Actions</li>
+              <li>Docker &amp; Compose</li>
+              <li>AWS / Cloudflare Workers</li>
+              <li>Vitest &amp; Playwright</li>
+              <li>Figma &amp; Design Tokens</li>
+              <li>WCAG 2.2 Accessibility</li>
+              <li>Lighthouse &amp; Web Vitals</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience, Education & Certifications -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Career Path</span>
+          <h2>Experience, Education &amp; Credentials</h2>
+        </div>
+
+        <div class="experience-layout">
+          <div class="timeline">
+            <article class="timeline-item glass-card reveal">
+              <div class="timeline-meta">
+                <span class="timeline-date">2023 — Present</span>
+                <span class="timeline-loc">Mizan-Tepi University · Ethiopia</span>
+              </div>
+              <h3>B.Sc. in Software Engineering (4th Year)</h3>
+              <p>Pursuing a Bachelor of Science in Software Engineering with focus on Web Engineering, Software Architecture, Database Systems, and Human-Computer Interaction.</p>
+              <div class="timeline-tags">
+                <span>Software Architecture</span><span>Databases</span><span>HCI</span><span>Algorithms</span>
+              </div>
+            </article>
+
+            <article class="timeline-item glass-card reveal">
+              <div class="timeline-meta">
+                <span class="timeline-date">2024 — Present</span>
+                <span class="timeline-loc">Addis Ababa, Ethiopia · Remote</span>
+              </div>
+              <h3>Freelance Full-Stack &amp; UI Developer</h3>
+              <p>Designing and shipping responsive web applications, REST APIs, and accessible component libraries for startups and local businesses.</p>
+              <div class="timeline-tags">
+                <span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span>
+              </div>
+            </article>
+
+            <article class="timeline-item glass-card reveal">
+              <div class="timeline-meta">
+                <span class="timeline-date">2023 — 2024</span>
+                <span class="timeline-loc">Mizan-Tepi Tech Community</span>
+              </div>
+              <h3>Student Developer &amp; Peer Mentor</h3>
+              <p>Collaborated on campus web portals, led Git &amp; modern JavaScript study sessions, and helped peers debug full-stack capstone projects.</p>
+              <div class="timeline-tags">
+                <span>JavaScript</span><span>Git</span><span>CSS3</span><span>PostgreSQL</span>
+              </div>
+            </article>
+          </div>
+
+          <aside class="credentials-panel glass-card reveal">
+            <div class="credentials-head">
+              <h3>Certifications &amp; Awards Gallery</h3>
+              <button type="button" class="copy-chip" id="toggle-cert-form-btn" hidden>+ Upload</button>
+            </div>
+
+            <form class="cert-upload-form" id="cert-upload-form" hidden>
+              <label>
+                <span>Title</span>
+                <input type="text" id="cert-title" placeholder="e.g. Machine Learning Certificate" required />
+              </label>
+              <label>
+                <span>Issuer &amp; Year</span>
+                <input type="text" id="cert-issuer" placeholder="e.g. Coursera · 2025" required />
+              </label>
+              <label>
+                <span>Certificate File (Image or PDF)</span>
+                <input type="file" id="cert-file" accept="image/*,.pdf" />
+              </label>
+              <div class="cert-form-actions">
+                <button type="submit" class="btn btn-primary btn-sm">Save to PC</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="cancel-cert-btn">Cancel</button>
+              </div>
+            </form>
+
+            <div class="cert-gallery-grid" id="credential-list">
+              <p class="credential-empty">No certifications uploaded yet.</p>
+            </div>
+
+            <button type="button" class="btn btn-ghost full-width" data-open-resume data-cursor>
+              Open Full Print-Ready CV →
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="eyebrow">Selected Work</span>
+            <h2>Featured Projects</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all" data-cursor>All</button>
+            <button class="filter-btn" type="button" data-filter="ai" data-cursor>AI / ML</button>
+            <button class="filter-btn" type="button" data-filter="fullstack" data-cursor>Full-Stack</button>
+            <button class="filter-btn" type="button" data-filter="frontend" data-cursor>Frontend / UI</button>
+            <button class="filter-btn" type="button" data-filter="opensource" data-cursor>Open Source</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project glass-card reveal" data-category="fullstack" data-project-id="pulse" data-cursor>
+            <div class="project-thumb thumb-1" aria-hidden="true">
+              <div class="thumb-ui">
+                <div class="thumb-bar"></div>
+                <div class="thumb-chart">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <span class="thumb-index">01</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>TypeScript</span>
+                <span>React</span>
+                <span>Node.js</span>
+                <span>PostgreSQL</span>
+              </div>
+              <h3>Pulse Analytics Dashboard</h3>
+              <p>Real-time SaaS telemetry workspace with customizable drag-and-drop widgets, sub-second query filtering,
+                and anomaly alerts.</p>
+              <div class="project-metrics">
+                <span><strong>42%</strong> faster queries</span>
+                <span><strong>80k+</strong> MAU</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="btn-link" data-open-project="pulse">Case Study →</button>
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="btn-link-muted">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project glass-card reveal" data-category="fullstack" data-project-id="aura" data-cursor>
+            <div class="project-thumb thumb-2" aria-hidden="true">
+              <div class="thumb-ui">
+                <div class="thumb-pill"></div>
+                <div class="thumb-cards">
+                  <span></span><span></span>
+                </div>
+              </div>
+              <span class="thumb-index">02</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Next.js</span>
+                <span>Stripe</span>
+                <span>Redis</span>
+              </div>
+              <h3>Aura Commerce Platform</h3>
+              <p>Headless e-commerce storefront featuring edge-cached catalog search, smooth view transitions, and
+                1-click checkout.</p>
+              <div class="project-metrics">
+                <span><strong>99</strong> Lighthouse</span>
+                <span><strong>+24%</strong> conversion</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="btn-link" data-open-project="aura">Case Study →</button>
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="btn-link-muted">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project glass-card reveal" data-category="opensource" data-project-id="kinetix" data-cursor>
+            <div class="project-thumb thumb-3" aria-hidden="true">
+              <div class="thumb-ui">
+                <div class="thumb-grid-dots"></div>
+              </div>
+              <span class="thumb-index">03</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Design System</span>
+                <span>CSS</span>
+                <span>WCAG AA</span>
+              </div>
+              <h3>Kinetix UI Kit</h3>
+              <p>Zero-dependency accessible component library with keyboard navigation, motion primitives, and CSS
+                custom property theming.</p>
+              <div class="project-metrics">
+                <span><strong>6.4k</strong> GitHub stars</span>
+                <span><strong>4.2kB</strong> gzipped</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="btn-link" data-open-project="kinetix">Case Study →</button>
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="btn-link-muted">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project glass-card reveal" data-category="frontend" data-project-id="synth" data-cursor>
+            <div class="project-thumb thumb-4" aria-hidden="true">
+              <div class="thumb-ui">
+                <div class="thumb-wave"></div>
+              </div>
+              <span class="thumb-index">04</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>WebAudio</span>
+                <span>Canvas</span>
+                <span>TypeScript</span>
+              </div>
+              <h3>SynthFlow Studio</h3>
+              <p>Browser-based collaborative audio &amp; MIDI sequencer with 60fps waveform rendering and zero-install
+                project sharing.</p>
+              <div class="project-metrics">
+                <span><strong>60fps</strong> canvas</span>
+                <span><strong>&lt;12ms</strong> latency</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="btn-link" data-open-project="synth">Case Study →</button>
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="btn-link-muted">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project glass-card reveal" data-category="opensource" data-project-id="trace" data-cursor>
+            <div class="project-thumb thumb-5" aria-hidden="true">
+              <div class="thumb-ui">
+                <div class="thumb-terminal-lines">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+              <span class="thumb-index">05</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Node.js</span>
+                <span>CLI</span>
+                <span>OpenTelemetry</span>
+              </div>
+              <h3>TraceLens CLI</h3>
+              <p>Developer CLI for inspecting distributed traces, visualizing latency waterfalls in the terminal, and
+                catching N+1 queries in CI.</p>
+              <div class="project-metrics">
+                <span><strong>5.8k</strong> GitHub stars</span>
+                <span><strong>180k</strong> npm/mo</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="btn-link" data-open-project="trace">Case Study →</button>
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="btn-link-muted">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project glass-card reveal" data-category="frontend" data-project-id="atlas" data-cursor>
+            <div class="project-thumb thumb-6" aria-hidden="true">
+              <div class="thumb-ui">
+                <div class="thumb-orbit"></div>
+              </div>
+              <span class="thumb-index">06</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>React</span>
+                <span>D3.js</span>
+                <span>Tailwind</span>
+              </div>
+              <h3>Atlas Climate Explorer</h3>
+              <p>Interactive geospatial climate data explorer rendering 100k+ data points smoothly with accessible
+                keyboard data tables.</p>
+              <div class="project-metrics">
+                <span><strong>100k+</strong> points</span>
+                <span><strong>AA+</strong> accessible</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="btn-link" data-open-project="atlas">Case Study →</button>
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="btn-link-muted">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project glass-card reveal" data-category="ai" data-project-id="intellidoc" data-cursor>
+            <div class="project-thumb thumb-1" aria-hidden="true">
+              <div class="thumb-ui">
+                <div class="thumb-bar"></div>
+                <div class="thumb-grid-dots"></div>
+              </div>
+              <span class="thumb-index">07</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Python</span>
+                <span>PyTorch</span>
+                <span>Scikit-learn</span>
+                <span>FastAPI</span>
+              </div>
+              <h3>IntelliDoc ML &amp; RAG Assistant</h3>
+              <p>Intelligent document Q&amp;A and classification pipeline combining embeddings, vector search, and a FastAPI + React interface.</p>
+              <div class="project-metrics">
+                <span><strong>94%</strong> F1 accuracy</span>
+                <span><strong>&lt;350ms</strong> retrieval</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="btn-link" data-open-project="intellidoc">Case Study →</button>
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="btn-link-muted">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Kind Words</span>
+          <h2>Trusted by Engineering &amp; Product Leaders</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial glass-card reveal">
+            <p>"Alex has a rare combination of systems-level engineering rigor and sharp visual taste. Our dashboard
+              redesign shipped ahead of schedule and doubled user retention."</p>
+            <footer>
+              <div class="avatar" aria-hidden="true">MC</div>
+              <div>
+                <strong>Maya Chen</strong>
+                <span>VP of Product, NovaCloud Systems</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial glass-card reveal">
+            <p>"The design system Alex architected unified four separate frontend apps into one cohesive codebase.
+              Onboarding new engineers went from weeks to days."</p>
+            <footer>
+              <div class="avatar" aria-hidden="true">DK</div>
+              <div>
+                <strong>David Kim</strong>
+                <span>Staff Engineer, Studio Partner</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial glass-card reveal">
+            <p>"Zero fluff, crystal-clear communication, and meticulous attention to accessibility. Every edge case was
+              handled before we even asked."</p>
+            <footer>
+              <div class="avatar" aria-hidden="true">SR</div>
+              <div>
+                <strong>Sofia Rossi</strong>
+                <span>Founder, Aura Commerce</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Writing / Articles Section -->
+    <section id="writing" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Writing &amp; Notes</span>
+          <h2>Engineering Articles</h2>
+        </div>
+
+        <div class="writing-grid">
+          <article class="article-card glass-card reveal" data-cursor>
+            <div class="article-meta">
+              <span class="article-tag">Performance</span>
+              <span>6 min read</span>
+            </div>
+            <h3>Eliminating Layout Shift in Real-Time Dashboards</h3>
+            <p>Practical patterns for skeleton sizing, CSS containment, and streaming updates without jarring visual
+              jumps.</p>
+            <button type="button" class="btn-link" data-open-article="cls">Read Summary →</button>
+          </article>
+
+          <article class="article-card glass-card reveal" data-cursor>
+            <div class="article-meta">
+              <span class="article-tag">Design Systems</span>
+              <span>8 min read</span>
+            </div>
+            <h3>Zero-Runtime Theme Tokens with Modern CSS</h3>
+            <p>How to structure semantic color, elevation, and motion tokens using native CSS variables and
+              light-dark().</p>
+            <button type="button" class="btn-link" data-open-article="tokens">Read Summary →</button>
+          </article>
+
+          <article class="article-card glass-card reveal" data-cursor>
+            <div class="article-meta">
+              <span class="article-tag">Accessibility</span>
+              <span>5 min read</span>
+            </div>
+            <h3>Building Keyboard-First Modals &amp; Command Palettes</h3>
+            <p>Focus trapping, ARIA live regions, and restoring focus cleanly without heavy third-party dependencies.
+            </p>
+            <button type="button" class="btn-link" data-open-article="a11y">Read Summary →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-wrapper glass-card reveal">
+          <div class="contact-info">
+            <span class="eyebrow">Contact</span>
+            <h2>Let's build something great together</h2>
+            <p>Have a product to launch, a design system to scale, or a role to discuss? Send a note—I typically reply
+              within one business day.</p>
+
+            <ul class="contact-details">
+              <li>
+                <strong>Email:</strong>
+                <a href="mailto:eshetuhenok@portifolio.dev" data-cursor>eshetuhenok@portifolio.dev</a>
+                <button type="button" class="copy-chip" data-copy-email aria-label="Copy email address">Copy</button>
+              </li>
+              <li><strong>Location:</strong> Addis Ababa, Ethiopia · Remote Worldwide</li>
+              <li><strong>University:</strong> Mizan-Tepi University (4th Year Software Engineering)</li>
+              <li><strong>Availability:</strong> Open for internships, freelance &amp; software engineering roles</li>
+              <li>
+                <strong>Socials:</strong>
+                <a href="https://github.com" target="_blank" rel="noreferrer" data-cursor>GitHub</a> ·
+                <a href="https://linkedin.com" target="_blank" rel="noreferrer" data-cursor>LinkedIn</a> ·
+                <a href="https://x.com" target="_blank" rel="noreferrer" data-cursor>X / Twitter</a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Jane Doe" required autocomplete="name" />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" placeholder="jane@company.com" required autocomplete="email" />
+              </label>
+            </div>
+            <label>
+              <span>Inquiry Type</span>
+              <select name="topic">
+                <option value="product">Full-Stack Product Build</option>
+                <option value="design-system">Design System / UI Architecture</option>
+                <option value="role">Full-Time / Contract Role</option>
+                <option value="advisory">Performance &amp; A11y Audit</option>
+              </select>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" placeholder="Tell me about your timeline, goals, or team..."
+                required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary magnetic" data-cursor>Send Message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="logo">Portifolio<span>.</span></a>
+        <p>&copy; <span id="year"></span> Eshetu Henok · Addis Ababa, Ethiopia.</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-cmd" id="footer-cmd-btn">Command Palette <kbd>Ctrl+K</kbd></button>
+        <a href="#hero" class="back-to-top" data-cursor>Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <dialog class="modal" id="project-modal" aria-labelledby="project-modal-title">
+    <div class="modal-card glass-card">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" id="project-modal-category">Case Study</span>
+          <h2 id="project-modal-title">Project Title</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-modal aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="project-modal-body"></div>
+    </div>
+  </dialog>
+
+  <!-- Article Reader Modal -->
+  <dialog class="modal" id="article-modal" aria-labelledby="article-modal-title">
+    <div class="modal-card glass-card">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" id="article-modal-tag">Article</span>
+          <h2 id="article-modal-title">Article Title</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-modal aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="article-modal-body"></div>
+    </div>
+  </dialog>
+
+  <!-- Print-Ready Resume / CV Modal -->
+  <dialog class="modal modal-wide" id="resume-modal" aria-labelledby="resume-modal-title">
+    <div class="modal-card glass-card resume-sheet">
+      <div class="modal-header no-print">
+        <div>
+          <span class="eyebrow">Curriculum Vitae</span>
+          <h2 id="resume-modal-title">Eshetu Henok — Resume</h2>
+        </div>
+        <div class="modal-header-actions">
+          <button class="btn btn-primary btn-sm" type="button" id="print-resume-btn">Print / Save PDF</button>
+          <button class="icon-btn" type="button" data-close-modal aria-label="Close resume">✕</button>
+        </div>
+      </div>
+
+      <div class="resume-content">
+        <div class="resume-top">
+          <div>
+            <h3>Eshetu Henok</h3>
+            <p class="resume-role">4th Year Software Engineering Student &amp; Full-Stack Developer</p>
+          </div>
+          <div class="resume-contact">
+            <span>eshetuhenok@portifolio.dev</span>
+            <span>Addis Ababa, Ethiopia</span>
+            <span>Mizan-Tepi University</span>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h4>Summary</h4>
+          <p>4th-year Software Engineering student at Mizan-Tepi University based in Addis Ababa, Ethiopia. Passionate about full-stack web engineering, accessible UI architecture, and building scalable software solutions.</p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Experience</h4>
+          <div class="resume-item">
+            <div class="resume-item-head">
+              <strong>Freelance Full-Stack &amp; UI Developer — Remote</strong>
+              <span>2024 — Present</span>
+            </div>
+            <ul>
+              <li>Built responsive web applications, interactive dashboards, and REST APIs with TypeScript, React, and Node.js.</li>
+              <li>Focused on Core Web Vitals optimization, semantic HTML, and WCAG accessibility.</li>
+            </ul>
+          </div>
+          <div class="resume-item">
+            <div class="resume-item-head">
+              <strong>Student Developer &amp; Peer Mentor — Mizan-Tepi University</strong>
+              <span>2023 — 2024</span>
+            </div>
+            <ul>
+              <li>Collaborated on academic software engineering projects and mentored peers in Git, JavaScript, and SQL.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h4>Education</h4>
+          <p><strong>B.Sc. in Software Engineering (4th Year)</strong> — Mizan-Tepi University, Ethiopia (Expected Graduation: Next Academic Year)</p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Core Skills</h4>
+          <p>Python, PyTorch, Scikit-learn, Pandas, LLMs / RAG, TypeScript, React, Next.js, Node.js, FastAPI, PostgreSQL, Docker, WCAG 2.2</p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Command Palette Modal -->
+  <dialog class="modal modal-cmd" id="cmd-modal" aria-label="Command palette">
+    <div class="modal-card glass-card cmd-card">
+      <div class="cmd-input-wrap">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" />
+        </svg>
+        <input type="text" id="cmd-input" placeholder="Type a command or jump to section..." autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+    </div>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
