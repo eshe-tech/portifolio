@@ -115,7 +115,7 @@ const ARTICLES = {
   }
 };
 
-const EMAIL_ADDRESS = "eshetuhenok@portifolio.dev";
+const EMAIL_ADDRESS = "enkuwaneshetu@gmail.com";
 
 // Toast helper
 const toastEl = document.getElementById("toast");

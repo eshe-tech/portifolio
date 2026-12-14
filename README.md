@@ -17,5 +17,5 @@ A modern, responsive, zero-build personal portfolio built with semantic HTML, mo
 ## Quick Customization
 
 1. Personalized for **Eshetu Henok** (4th Year Software Engineering Student at Mizan-Tepi University, based in Addis Ababa, Ethiopia).
-2. Update `eshetuhenok@portifolio.dev`, `PROJECTS`, and `ARTICLES` in `script.js` with your own email, case studies, links, and write-ups.
+2. Update `enkuwaneshetu@gmail.com`, `PROJECTS`, and `ARTICLES` in `script.js` with your own email, case studies, links, and write-ups.
 3. Open `index.html` directly in your browser or serve the folder with any static server (e.g., `npx serve .`).
